@@ -1,0 +1,21 @@
+# Requirements
+
+## Functional Requirements
+
+| ID | Requirement |
+|----|-------------|
+| R1 | Sistem harus memungkinkan pengguna menambahkan kegiatan baru dengan mengisi nama kegiatan, tanggal, dan waktu pelaksanaan. |
+| R2 | Sistem harus memungkinkan pengguna menambahkan deskripsi atau catatan tambahan pada setiap kegiatan. |
+| R3 | Sistem harus memungkinkan pengguna menentukan kategori kegiatan, seperti Academic, Personal, Organization, dan Others. |
+| R4 | Sistem harus memungkinkan pengguna menentukan tingkat prioritas kegiatan, yaitu Low, Medium, dan High. |
+| R5 | Sistem harus dapat menampilkan seluruh kegiatan yang telah disimpan oleh pengguna. |
+| R6 | Sistem harus dapat menampilkan kegiatan berdasarkan tanggal pelaksanaan. |
+| R7 | Sistem harus memungkinkan pengguna mengubah informasi kegiatan yang telah dibuat, termasuk nama, tanggal, waktu, dan kategori. |
+| R8 | Sistem harus memungkinkan pengguna menghapus kegiatan yang telah disimpan. |
+| R9 | Sistem harus memungkinkan pengguna mengubah status kegiatan menjadi Completed atau Pending. |
+| R10 | Sistem harus dapat mengurutkan kegiatan berdasarkan tanggal dan waktu pelaksanaan. |
+| R11 | Sistem harus memungkinkan pengguna mengatur waktu pengingat (reminder) untuk setiap kegiatan. |
+| R12 | Sistem harus dapat menampilkan notifikasi pengingat ketika waktu pengingat suatu kegiatan telah tiba selama aplikasi berjalan. |
+| R13 | Sistem harus dapat menampilkan daftar kegiatan yang telah melewati tanggal pelaksanaan dan belum diselesaikan (Overdue). |
+| R14 | Sistem harus memungkinkan pengguna mencari kegiatan berdasarkan nama kegiatan. |
+| R15 | Sistem harus menyimpan seluruh data kegiatan sehingga data tetap tersedia ketika aplikasi ditutup dan dijalankan kembali. |
