@@ -1,0 +1,12 @@
+# File cache dan environment Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# File pengaturan editor & sistem operasi
+.vscode/
+.DS_Store
+Thumbs.db
