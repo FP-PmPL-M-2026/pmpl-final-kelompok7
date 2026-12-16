@@ -1,6 +1,6 @@
 """AntiNgaret — aplikasi CLI pengelola tugas dan kegiatan mahasiswa.
 
-Implementasi mengikuti dokumen FP PMPL/04_Design.md.
+Implementasi mengikuti dokumen docs/04_Design.md.
 """
 
 import json
