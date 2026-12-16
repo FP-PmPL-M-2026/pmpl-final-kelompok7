@@ -32,7 +32,7 @@ Berdasarkan pemeriksaan terhadap 11 requirement, seluruh kebutuhan telah memilik
 
 Tidak ditemukan requirement yang belum memiliki fungsi pendukung. Implementasi juga telah menyediakan validasi untuk beberapa masukan yang tidak sesuai, seperti jenis catatan, status, nomor catatan, dan format tanggal.
 
-Namun, pemenuhan requirement secara implementasi perlu dibedakan dari keberhasilan pengujian. Kepastian bahwa seluruh fungsi berjalan sesuai harapan akan ditentukan melalui eksekusi test case pada bagian berikutnya.
+Namun, pemenuhan requirement secara implementasi perlu dibedakan dari keberhasilan pengujian. Kepastian bahwa seluruh fungsi berjalan sesuai harapan ditentukan melalui eksekusi test case pada bagian berikutnya.
 
 ---
 
@@ -42,7 +42,7 @@ Pengujian dilakukan menggunakan metode *Black Box Testing*, yaitu dengan memberi
 
 Setiap test case disusun berdasarkan requirement R1 sampai R11. Pengujian tambahan juga dilakukan terhadap masukan yang tidak valid dan kondisi khusus (*edge case*) untuk memeriksa ketahanan fungsi program.
 
-Kolom Expected Result merupakan hasil yang diharapkan berdasarkan requirement sebelum pengujian dilakukan. Sementara itu, kolom Actual Result akan diisi berdasarkan keluaran aktual setelah program dijalankan.
+Kolom Expected Result merupakan hasil yang diharapkan berdasarkan requirement sebelum pengujian dilakukan. Sementara itu, kolom Actual Result diisi berdasarkan keluaran aktual setelah program dijalankan.
 
 **Keterangan:** Tanda titik koma (;) pada kolom Input memisahkan perintah yang diketik pada baris CLI yang berbeda. Khusus pengujian penyimpanan data, proses dilanjutkan pada sesi aplikasi berikutnya.
 
@@ -50,25 +50,25 @@ Kolom Expected Result merupakan hasil yang diharapkan berdasarkan requirement se
 
 | ID | Req. | Input | Expected result | Actual result | Result |
 |---|---|---|---|---|---|
-| T1 | R1 | `tambah tugas Kerjakan laporan` ; `keluar` | Sistem berhasil menambahkan tugas baru dan memberikan konfirmasi kepada pengguna. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T2 | R1 | `tambah acara Acara tidak valid` ; `keluar` | Sistem menolak jenis catatan yang tidak sesuai dengan pilihan tugas atau kegiatan dan memberikan pesan kesalahan. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T3 | R1 | `tambah tugas` ; `keluar` | Sistem menolak penambahan catatan yang tidak memiliki judul. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T4 | R2 | Sesi 1: `tambah kegiatan Rapat organisasi` ; `keluar`. Sesi 2: `daftar` ; `keluar` | Judul kegiatan tersimpan dan tetap dapat ditampilkan setelah aplikasi ditutup dan dijalankan kembali. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T5 | R3 | `tambah tugas Laporan praktikum` ; `tambah kegiatan Rapat himpunan` ; `daftar` ; `keluar` | Sistem menampilkan seluruh tugas dan kegiatan yang telah ditambahkan dalam satu daftar. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T6 | R4 | `tambah tugas Draf awal` ; `ubah 1 Revisi draf akhir` ; `daftar` ; `keluar` | Judul catatan berhasil diubah dan daftar menampilkan judul terbaru. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T7 | R4 | `tambah kegiatan Rapat divisi` ; `hapus 1` ; `daftar` ; `keluar` | Catatan berhasil dihapus dan tidak lagi muncul dalam daftar. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T8 | R4 | `tambah tugas Tugas awal` ; `ubah abc Judul baru` ; `keluar` | Sistem menolak nomor catatan yang bukan angka dan memberikan pesan kesalahan. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T9 | R5 | `tambah tugas Membaca materi` ; `tambah kegiatan Menghadiri rapat` ; `status 1 selesai` ; `status 2 selesai` ; `daftar` ; `status 1 belum` ; `status 2 belum` ; `daftar` ; `keluar` | Sistem menerima kedua status untuk tugas maupun kegiatan dan menampilkan indikator penyelesaian yang sesuai. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T10 | R5 | `tambah tugas Tugas awal` ; `status 1 proses` ; `keluar` | Sistem menolak status yang tidak termasuk pilihan selesai atau belum. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T11 | R6 | `tambah tugas Menyusun makalah` ; `status 1 selesai` ; `daftar` ; `keluar` | Sistem berhasil mengubah status tugas menjadi selesai dan menampilkan perubahan tersebut. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T12 | R7 | `tambah tugas Tugas selesai` ; `tambah kegiatan Kegiatan aktif` ; `status 1 selesai` ; `saring selesai` ; `saring belum` ; `keluar` | Perintah penyaringan selesai hanya menampilkan catatan selesai, sedangkan penyaringan belum hanya menampilkan catatan belum selesai. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T13 | R8 | `tambah tugas Pengumpulan esai` ; `tenggat 1 2026-12-20` ; `daftar` ; `keluar` | Sistem berhasil menetapkan tanggal tenggat dan menyimpannya pada catatan tugas. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T14 | R8 | `tambah tugas Tugas tanggal` ; `tenggat 1 2026-1-5` ; `keluar` | Sistem menolak format tanggal yang tidak sesuai dengan format YYYY-MM-DD. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T15 | R8 | `tambah tugas Tugas tanggal` ; `tenggat 9 2026-12-20` ; `keluar` | Sistem menolak penetapan tanggal pada nomor catatan yang tidak tersedia. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T16 | R9 | `tambah tugas Ujian akhir` ; `tambah kegiatan Seminar kampus` ; `tenggat 1 2026-12-22` ; `tenggat 2 2026-12-18` ; `daftar` ; `keluar` | Sistem menampilkan tanggal tugas sebagai tenggat dan tanggal kegiatan sebagai jadwal pelaksanaan. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T17 | R10 | `tambah tugas Deadline kedua` ; `tambah kegiatan Jadwal pertama` ; `tambah tugas Tanpa tanggal` ; `tenggat 1 2026-12-20` ; `tenggat 2 2026-12-10` ; `urut` ; `keluar` | Sistem menampilkan catatan berdasarkan tanggal secara berurutan dari tanggal paling awal hingga paling akhir. Catatan tanpa tanggal ditempatkan di akhir. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T18 | R11 | `tambah tugas Tugas lewat tenggat` ; `tambah tugas Tugas selesai` ; `tambah kegiatan Kegiatan lampau` ; `tambah tugas Tugas mendatang` ; `tenggat 1 2000-01-01` ; `tenggat 2 2000-01-02` ; `tenggat 3 2000-01-03` ; `tenggat 4 2999-01-01` ; `status 2 selesai` ; `terlambat` ; `keluar` | Sistem hanya menampilkan tugas yang tanggalnya telah lewat dan masih belum selesai. Tugas selesai, kegiatan, dan tugas mendatang tidak ditampilkan. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
-| T19 | R11 | `tambah tugas Tenggat hari ini` ; `tenggat 1 2026-12-15` ; `terlambat` ; `keluar` | Tugas yang memiliki tenggat tepat pada tanggal pengujian tidak boleh diidentifikasi sebagai tugas yang telah melewati tenggat. | [BELUM DIJALANKAN] | [BELUM DIUJI] |
+| T1 | R1 | `tambah tugas Kerjakan laporan` ; `keluar` | Sistem berhasil menambahkan tugas baru dan memberikan konfirmasi kepada pengguna. | `Tugas 'Kerjakan laporan' ditambahkan sebagai nomor 1.` | pass |
+| T2 | R1 | `tambah acara Acara tidak valid` ; `keluar` | Sistem menolak jenis catatan yang tidak sesuai dengan pilihan tugas atau kegiatan dan memberikan pesan kesalahan. | `Jenis harus 'tugas' atau 'kegiatan' dan judul wajib diisi.` | pass |
+| T3 | R1 | `tambah tugas` ; `keluar` | Sistem menolak penambahan catatan yang tidak memiliki judul. | `Jenis harus 'tugas' atau 'kegiatan' dan judul wajib diisi.` | pass |
+| T4 | R2 | Sesi 1: `tambah kegiatan Rapat organisasi` ; `keluar`. Sesi 2: `daftar` ; `keluar` | Judul kegiatan tersimpan dan tetap dapat ditampilkan setelah aplikasi ditutup dan dijalankan kembali. | `1. [ ] (kegiatan) Rapat organisasi  jadwal : -` | pass |
+| T5 | R3 | `tambah tugas Laporan praktikum` ; `tambah kegiatan Rapat himpunan` ; `daftar` ; `keluar` | Sistem menampilkan seluruh tugas dan kegiatan yang telah ditambahkan dalam satu daftar. | `1. [ ] (tugas)    Laporan praktikum tenggat: -`<br>`2. [ ] (kegiatan) Rapat himpunan    jadwal : -` | pass |
+| T6 | R4 | `tambah tugas Draf awal` ; `ubah 1 Revisi draf akhir` ; `daftar` ; `keluar` | Judul catatan berhasil diubah dan daftar menampilkan judul terbaru. | `Catatan nomor 1 diubah menjadi 'Revisi draf akhir'.`<br>`1. [ ] (tugas)    Revisi draf akhir tenggat: -` | pass |
+| T7 | R4 | `tambah kegiatan Rapat divisi` ; `hapus 1` ; `daftar` ; `keluar` | Catatan berhasil dihapus dan tidak lagi muncul dalam daftar. | `Catatan 'Rapat divisi' dihapus.`<br>`Tidak ada catatan.` | pass |
+| T8 | R4 | `tambah tugas Tugas awal` ; `ubah abc Judul baru` ; `keluar` | Sistem menolak nomor catatan yang bukan angka dan memberikan pesan kesalahan. | `Catatan nomor abc tidak ditemukan.` | pass |
+| T9 | R5 | `tambah tugas Membaca materi` ; `tambah kegiatan Menghadiri rapat` ; `status 1 selesai` ; `status 2 selesai` ; `daftar` ; `status 1 belum` ; `status 2 belum` ; `daftar` ; `keluar` | Sistem menerima kedua status untuk tugas maupun kegiatan dan menampilkan indikator penyelesaian yang sesuai. | `1. [✓] (tugas)    Membaca materi    tenggat: -`<br>`2. [✓] (kegiatan) Menghadiri rapat  jadwal : -`<br>`1. [ ] (tugas)    Membaca materi    tenggat: -`<br>`2. [ ] (kegiatan) Menghadiri rapat  jadwal : -` | pass |
+| T10 | R5 | `tambah tugas Tugas awal` ; `status 1 proses` ; `keluar` | Sistem menolak status yang tidak termasuk pilihan selesai atau belum. | `Status harus 'selesai' atau 'belum'.` | pass |
+| T11 | R6 | `tambah tugas Menyusun makalah` ; `status 1 selesai` ; `daftar` ; `keluar` | Sistem berhasil mengubah status tugas menjadi selesai dan menampilkan perubahan tersebut. | `Status catatan nomor 1 diubah menjadi selesai.`<br>`1. [✓] (tugas)    Menyusun makalah  tenggat: -` | pass |
+| T12 | R7 | `tambah tugas Tugas selesai` ; `tambah kegiatan Kegiatan aktif` ; `status 1 selesai` ; `saring selesai` ; `saring belum` ; `keluar` | Perintah penyaringan selesai hanya menampilkan catatan selesai, sedangkan penyaringan belum hanya menampilkan catatan belum selesai. | `1. [✓] (tugas)    Tugas selesai     tenggat: -`<br>`2. [ ] (kegiatan) Kegiatan aktif    jadwal : -` | pass |
+| T13 | R8 | `tambah tugas Pengumpulan esai` ; `tenggat 1 2026-12-20` ; `daftar` ; `keluar` | Sistem berhasil menetapkan tanggal tenggat dan menyimpannya pada catatan tugas. | `Tanggal catatan nomor 1 ditetapkan ke 2026-12-20.`<br>`1. [ ] (tugas)    Pengumpulan esai  tenggat: 2026-12-20` | pass |
+| T14 | R8 | `tambah tugas Tugas tanggal` ; `tenggat 1 2026-1-5` ; `keluar` | Sistem menolak format tanggal yang tidak sesuai dengan format YYYY-MM-DD. | `Format tanggal salah. Gunakan YYYY-MM-DD.` | pass |
+| T15 | R8 | `tambah tugas Tugas tanggal` ; `tenggat 9 2026-12-20` ; `keluar` | Sistem menolak penetapan tanggal pada nomor catatan yang tidak tersedia. | `Catatan nomor 9 tidak ditemukan.` | pass |
+| T16 | R9 | `tambah tugas Ujian akhir` ; `tambah kegiatan Seminar kampus` ; `tenggat 1 2026-12-22` ; `tenggat 2 2026-12-18` ; `daftar` ; `keluar` | Sistem menampilkan tanggal tugas sebagai tenggat dan tanggal kegiatan sebagai jadwal pelaksanaan. | `1. [ ] (tugas)    Ujian akhir       tenggat: 2026-12-22`<br>`2. [ ] (kegiatan) Seminar kampus    jadwal : 2026-12-18` | pass |
+| T17 | R10 | `tambah tugas Deadline kedua` ; `tambah kegiatan Jadwal pertama` ; `tambah tugas Tanpa tanggal` ; `tenggat 1 2026-12-20` ; `tenggat 2 2026-12-10` ; `urut` ; `keluar` | Sistem menampilkan catatan berdasarkan tanggal secara berurutan dari tanggal paling awal hingga paling akhir. Catatan tanpa tanggal ditempatkan di akhir. | `2. [ ] (kegiatan) Jadwal pertama    jadwal : 2026-12-10`<br>`1. [ ] (tugas)    Deadline kedua    tenggat: 2026-12-20`<br>`3. [ ] (tugas)    Tanpa tanggal     tenggat: -`<br>`Catatan tanpa tanggal ditaruh di akhir daftar.` | pass |
+| T18 | R11 | `tambah tugas Tugas lewat tenggat` ; `tambah tugas Tugas selesai` ; `tambah kegiatan Kegiatan lampau` ; `tambah tugas Tugas mendatang` ; `tenggat 1 2000-01-01` ; `tenggat 2 2000-01-02` ; `tenggat 3 2000-01-03` ; `tenggat 4 2999-01-01` ; `status 2 selesai` ; `terlambat` ; `keluar` | Sistem hanya menampilkan tugas yang tanggalnya telah lewat dan masih belum selesai. Tugas selesai, kegiatan, dan tugas mendatang tidak ditampilkan. | `1. [ ] (tugas)    Tugas lewat tenggat tenggat: 2000-01-01` | pass |
+| T19 | R11 | `tambah tugas Tenggat hari ini` ; `tenggat 1 2026-12-16` ; `terlambat` ; `keluar` | Tugas yang memiliki tenggat tepat pada tanggal pengujian tidak boleh diidentifikasi sebagai tugas yang telah melewati tenggat. | `Tidak ada tugas terlambat.` | pass |
 
 ### Ringkasan Pengelompokan Test Case
 
@@ -106,6 +106,9 @@ Pengujian dilakukan dengan menjalankan aplikasi Anti-Ngaret melalui terminal men
 | Antarmuka | Command Line Interface (CLI) |
 | Metode pengujian | Black Box Testing |
 | Penyimpanan data | JSON (`antingaret.json`) |
+| Tanggal pengujian | 2026-12-16 |
+| Versi Python | 3.14.10 |
+| Cara eksekusi | Perintah dikirim ke CLI melalui skrip, dengan berkas data kosong untuk setiap test case |
 | Perintah eksekusi | `python src/antingaret.py` |
 | Source code | `antingaret.py` |
 
@@ -241,13 +244,13 @@ terlambat
 
 # T19
 tambah tugas Tenggat hari ini
-tenggat 1 2026-12-15
+tenggat 1 2026-12-16
 terlambat
 ```
 
 ### 3.4 Penentuan Hasil Pengujian
 
-Setelah seluruh test case dijalankan, hasil aktual dicatat ke dalam tabel pada bagian 2.
+Setelah seluruh test case dijalankan, hasil aktual dicatat ke dalam tabel pada bagian 2. Kolom Actual Result memuat keluaran dari perintah yang diuji; keluaran perintah persiapan tidak ditulis.
 
 Ketentuan pengisian hasil:
 
@@ -282,12 +285,10 @@ Apabila ditemukan kegagalan, tim perlu melakukan langkah berikut:
 
 | ID Test | Penyebab Bug | Perbaikan | Hasil Setelah Perbaikan |
 |---|---|---|---|
-| - | Belum dapat ditentukan karena eksekusi test case belum dilakukan. | Belum ada perubahan kode. Perbaikan dilakukan apabila ditemukan kegagalan pengujian. | [BELUM DIUJI] |
+| - | Tidak ada test case yang gagal. | Tidak ada perubahan kode. | - |
 
 ### 4.3 Kesimpulan Perbaikan
 
-Pada tahap ini belum dapat disimpulkan apakah terdapat bug atau tidak karena hasil aktual dari 19 test case belum tersedia.
+Dari 19 test case yang dijalankan, 19 berstatus pass dan 0 berstatus fail. Keluaran aktual pada seluruh test case sesuai dengan expected result, sehingga source code tidak diubah pada tahap ini.
 
-Oleh karena itu, source code tidak diubah terlebih dahulu. Perubahan hanya akan dilakukan apabila hasil pengujian menunjukkan adanya ketidaksesuaian antara actual result dan expected result.
-
-
+Hasil ini hanya berlaku untuk kondisi yang tercakup pada T1–T19.
