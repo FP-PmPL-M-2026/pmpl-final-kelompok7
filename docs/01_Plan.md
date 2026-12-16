@@ -44,7 +44,7 @@ Pengembangan AntiNgaret direncanakan melalui enam langkah berikut.
 | 3 | Use Case | Menggambarkan hubungan dan interaksi antara pengguna dengan aplikasi. | Menentukan aktor yang terlibat dan menyusun skenario interaksi yang menggambarkan penggunaan aplikasi. | Dokumen Use Case yang menggambarkan interaksi pengguna dengan aplikasi. | Raffa Satria Sujarwanto | 
 | 4 | Design | Menyusun rancangan sebagai pedoman sebelum aplikasi diimplementasikan. | Merancang struktur aplikasi, alur interaksi, dan representasi data berdasarkan hasil tahap sebelumnya. | Dokumen Design sebagai acuan pelaksanaan implementasi. | Kun Maliki Z.D. | 
 | 5 | Code | Mewujudkan rancangan aplikasi menjadi perangkat lunak yang dapat dijalankan. | Mengimplementasikan rancangan menggunakan bahasa pemrograman Python dan mengintegrasikan bagian-bagian aplikasi. | Kode sumber dan versi awal aplikasi AntiNgaret yang dapat dijalankan. | Kun Maliki Z.D. | 
-| 6 | Testing | Memeriksa kesesuaian aplikasi terhadap hasil analisis dan menemukan kesalahan yang perlu diperbaiki. | Menjalankan pengujian, mencatat hasil, mengidentifikasi kesalahan, dan melakukan perbaikan yang diperlukan. | Hasil pengujian dan versi aplikasi yang telah diperbaiki berdasarkan temuan pengujian. | Kun Maliki Z.D. |
+| 6 | Testing | Memeriksa kesesuaian aplikasi terhadap hasil analisis dan menemukan kesalahan yang perlu diperbaiki. | Menjalankan pengujian, mencatat hasil, mengidentifikasi kesalahan, dan melakukan perbaikan yang diperlukan. | Hasil pengujian dan versi aplikasi yang telah diperbaiki berdasarkan temuan pengujian. | Kun Maliki Z.D. dan Raffa Satria Sujarwanto |
 
 ### 3.3 Jadwal Pengerjaan
 

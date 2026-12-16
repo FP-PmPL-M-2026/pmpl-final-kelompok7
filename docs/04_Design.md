@@ -7,7 +7,7 @@ Dokumen ini menjadi acuan tahap Code. Rancangan diturunkan dari dokumen `02_Requ
 
 ## 1. Keputusan Desain
 
-Catatan akhir `03_UseCase.md` menyebutkan perbedaan pengertian informasi waktu antara R8 dan R9. Keputusan desainnya adalah sebagai berikut.
+Catatan akhir `03_use_case/use_cases.md` menyebutkan perbedaan pengertian informasi waktu antara R8 dan R9. Keputusan desainnya adalah sebagai berikut.
 
 - Setiap catatan memiliki satu kolom waktu bernama `tanggal` dengan format `YYYY-MM-DD`.
 - Untuk catatan berjenis `tugas`, `tanggal` berarti **tenggat penyelesaian**.
