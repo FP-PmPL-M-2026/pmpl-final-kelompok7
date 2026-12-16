@@ -3,7 +3,7 @@
 **Nama aplikasi:** AntiNgaret  
 **Penanggung jawab:** Kun Maliki Z.D.
 
-Dokumen ini menjadi acuan tahap Code. Rancangan diturunkan dari dokumen `02_Requirement.md` (R1–R11) dan `03_UseCase.md` (UC1–UC9). Jika rancangan berubah saat implementasi, dokumen ini harus diperbarui juga.
+Dokumen ini menjadi acuan tahap Code. Rancangan diturunkan dari dokumen `02_Requirements.md` (R1–R11) dan `03_use_case/use_cases.md` (UC1–UC9). Jika rancangan berubah saat implementasi, dokumen ini harus diperbarui juga.
 
 ## 1. Keputusan Desain
 

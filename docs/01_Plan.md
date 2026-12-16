@@ -44,4 +44,20 @@ Pengembangan AntiNgaret direncanakan melalui enam langkah berikut.
 | 3 | Use Case | Menggambarkan hubungan dan interaksi antara pengguna dengan aplikasi. | Menentukan aktor yang terlibat dan menyusun skenario interaksi yang menggambarkan penggunaan aplikasi. | Dokumen Use Case yang menggambarkan interaksi pengguna dengan aplikasi. | Raffa Satria Sujarwanto | 
 | 4 | Design | Menyusun rancangan sebagai pedoman sebelum aplikasi diimplementasikan. | Merancang struktur aplikasi, alur interaksi, dan representasi data berdasarkan hasil tahap sebelumnya. | Dokumen Design sebagai acuan pelaksanaan implementasi. | Kun Maliki Z.D. | 
 | 5 | Code | Mewujudkan rancangan aplikasi menjadi perangkat lunak yang dapat dijalankan. | Mengimplementasikan rancangan menggunakan bahasa pemrograman Python dan mengintegrasikan bagian-bagian aplikasi. | Kode sumber dan versi awal aplikasi AntiNgaret yang dapat dijalankan. | Kun Maliki Z.D. | 
-| 6 | Testing | Memeriksa kesesuaian aplikasi terhadap hasil analisis dan menemukan kesalahan yang perlu diperbaiki. | Menjalankan pengujian, mencatat hasil, mengidentifikasi kesalahan, dan melakukan perbaikan yang diperlukan. | Hasil pengujian dan versi aplikasi yang telah diperbaiki berdasarkan temuan pengujian. | Kun Maliki Z.D. | 
+| 6 | Testing | Memeriksa kesesuaian aplikasi terhadap hasil analisis dan menemukan kesalahan yang perlu diperbaiki. | Menjalankan pengujian, mencatat hasil, mengidentifikasi kesalahan, dan melakukan perbaikan yang diperlukan. | Hasil pengujian dan versi aplikasi yang telah diperbaiki berdasarkan temuan pengujian. | Kun Maliki Z.D. |
+
+### 3.3 Jadwal Pengerjaan
+
+Jadwal berikut merupakan realisasi pengerjaan yang disusun berdasarkan riwayat commit pada repository. Hari ke-1 adalah 7 Desember 2026, yaitu saat repository mulai diisi.
+
+| Hari ke- | Tanggal | Langkah | Output |
+|---:|---|---|---|
+| 1–6 | 7–12 Desember 2026 | Plan | `01_Plan.md` |
+| 3–7 | 9–13 Desember 2026 | Requirement | `02_Requirements.md` |
+| 7 | 13 Desember 2026 | Use Case | `03_use_case/use_cases.md` dan `use_case_diagram.png` |
+| 8 | 14 Desember 2026 | Design | `04_Design.md` |
+| 9 | 15 Desember 2026 | Code | `src/antingaret.py` |
+| 9–10 | 15–16 Desember 2026 | Testing | `05_Testing.md` dan `src/test_antingaret.py` |
+| 10 | 16 Desember 2026 | Dokumentasi dan perapian repository | `README.md` dan struktur folder `docs/` serta `src/` |
+
+Draf awal Requirement mulai disusun pada 9 Desember 2026, sebelum dokumen Plan selesai diperbarui pada 12 Desember 2026. Oleh karena itu, waktu kedua langkah tersebut saling beririsan.
