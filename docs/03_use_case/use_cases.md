@@ -2,7 +2,7 @@
 
 ## 1. Diagram Use Case
 
-![Diagram Use Case AntiNgaret](use-case-diagram.png)
+![Diagram Use Case AntiNgaret](use_case_diagram.png)
 
 ## 2. Penjelasan Diagram
 

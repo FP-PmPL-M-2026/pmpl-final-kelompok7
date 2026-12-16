@@ -95,7 +95,7 @@ Eksekusi pengujian bertujuan untuk mengetahui apakah program menghasilkan keluar
 
 Pengujian dilakukan dengan menjalankan aplikasi Anti-Ngaret melalui terminal menggunakan perintah:
 
-`python antingaret.py`
+`python src/antingaret.py`
 
 ### 3.1 Lingkungan Pengujian
 
@@ -106,7 +106,7 @@ Pengujian dilakukan dengan menjalankan aplikasi Anti-Ngaret melalui terminal men
 | Antarmuka | Command Line Interface (CLI) |
 | Metode pengujian | Black Box Testing |
 | Penyimpanan data | JSON (`antingaret.json`) |
-| Perintah eksekusi | `python antingaret.py` |
+| Perintah eksekusi | `python src/antingaret.py` |
 | Source code | `antingaret.py` |
 
 ### 3.2 Prosedur Eksekusi
@@ -114,7 +114,7 @@ Pengujian dilakukan dengan menjalankan aplikasi Anti-Ngaret melalui terminal men
 Pengujian dilakukan melalui beberapa tahapan berikut:
 
 1. Menyiapkan source code aplikasi Anti-Ngaret.
-2. Menjalankan program melalui terminal menggunakan perintah `python antingaret.py`.
+2. Menjalankan program melalui terminal menggunakan perintah `python src/antingaret.py`.
 3. Memberikan masukan sesuai skenario pada setiap test case.
 4. Mengamati keluaran program dan membandingkannya dengan expected result.
 5. Memeriksa penyimpanan data menggunakan pengujian lintas sesi pada T4.
